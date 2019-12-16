@@ -1,11 +1,11 @@
 
-App name
+App name:GESTION SCHOOL "SAYTOU NIANGOUM XALE YI"
 
-Team
+Team TEAM3 
 
-App description
+App description: "SAYTOU NIANGOUM XALE YI" est une application qui permet aux parents de pouvoir suivre les activités de leurs enfants a distance durant l'année scolaire ainsi cela permettrait au parent d'avoir un gain de temps surtout pour ceux qui sont dans le milieu professionnel et ainsi faciliter la tache au niveau des administration scolaire
 
-Idea Proposal
+Idea Proposal :
 
 (including the testing of the idea, the persona etc.)
 
@@ -15,7 +15,7 @@ Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.go
 
 Architecture & Design
 
-Content
+Content 
 
 Sprint 1
 
