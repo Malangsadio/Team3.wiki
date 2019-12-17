@@ -22,7 +22,7 @@ how: -coté administration elle permet la gestion du dossier de l’élève, ges
 
  Model de Persona
 
-    Assane est un ingénieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va 
+    Assane est un ingénieur qui est libre que durant les week-ends et il souhaite savoir si son enfant va 
     régulièrement a l’école ainsi a travers l'application il pourra surveiller les activités de son enfant.
 
     Fatou est une ménagère, et elle est la grande mère de nafi qui est une élève, comme elle ne sait ni lire ni écrire il 
