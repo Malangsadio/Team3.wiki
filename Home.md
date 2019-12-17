@@ -11,10 +11,11 @@ Persona
 2)Fatou est une menagere, et elle est la grande mere de nafi qui est une eleve, comme elle ne sait ni lire ni ecrire il pourra charger a modou de suivre le controle de sa petite fille. 
 
 
-3)Les principales fonctionnalités de sont énuméraient comme suite:
+3)Les principales fonctionnalités sont énuméraient comme suite:
   - Contrôler l’assiduité de l’élève durant sont parcours scolaire(absent,présent,retard);
   - Disponibilité de l'emploie du temps de l’élève pour leurs parents;
   - Disponibilité des bulletins d'examen de l’élève pour les parents; 
+
 (including the testing of the idea, the persona etc.)
 
 Calendar
