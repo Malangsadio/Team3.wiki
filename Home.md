@@ -17,6 +17,7 @@ Team:  TEAM3
 where: l'application concerne le milieu scolaire particulièrement les écoles primaire.   
 
  Model de Persona
+
     Assane est un ingénieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va 
     régulièrement a l’école ainsi a travers l'application il pourra surveiller les activités de son enfant.
 
