@@ -29,7 +29,7 @@ how: -coté administration elle permet la gestion du dossier de l’élève, ges
     pourra charger a modou de suivre le contrôle de sa petite fille. 
 
 
- Les fonctionnalités de l'application sont énuméraient comme suite:
+ Les fonctionnalités de l'application sont énumérées comme suite:
    - Permettre aux parents de poursuivre l’assiduité de l’élève(présence,absence,retard);
    - Disponibilité de l'emploie du temps de l’élève pour les parents;
    - Disponibilité des bulletins d'examen de l’élève pour les parents;
