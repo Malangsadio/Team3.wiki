@@ -4,23 +4,27 @@
 Team:  TEAM3 
 
  App description:  Gestion School "SAYTOU NIANGOUM XALE YI"
- Idea Proposal : cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si necessaire. 
+ Idea Proposal : cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si necessaire.
+
+ what: 
 
  why: c'est une application Web qui permet aux parents, enseignants et personnels administratifs d’éditer, consulter, imprimer et modifier toutes les informations d’un établissement scolaire en ligne à travers Internet.
 
  who: l'application va etre conçue pour que les parents puissent suivre les activités de leurs enfants durant l'année scolaire mais aussi va permettre aux administrations et enseignants d'informatiser certaines taches manuelles.
 
- what:
+
 
 where: l'application concerne le milieu scolaire particulièrement les écoles primaire.   
 
- Persona
-1) Assane est un ingénieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va régulièrement a l'ecole ainsi a travers l'application il pourra surveiller les activités de son enfant.
+ Model de Persona
+    Assane est un ingénieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va 
+    régulièrement a l’école ainsi a travers l'application il pourra surveiller les activités de son enfant.
 
-2) Fatou est une ménagère, et elle est la grande mère de nafi qui est une élève, comme elle ne sait ni lire ni écrire il pourra charger a modou de suivre le contrôle de sa petite fille. 
+    Fatou est une ménagère, et elle est la grande mère de nafi qui est une élève, comme elle ne sait ni lire ni écrire il 
+    pourra charger a modou de suivre le contrôle de sa petite fille. 
 
 
-3) Les fonctionnalités de l'application sont énuméraient comme suite:
+ Les fonctionnalités de l'application sont énuméraient comme suite:
    - Permettre aux parents de poursuivre l’assiduité de l’élève(présence,absence,retard);
    - Disponibilité de l'emploie du temps de l’élève pour les parents;
    - Disponibilité des bulletins d'examen de l’élève pour les parents;
