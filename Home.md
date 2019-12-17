@@ -8,6 +8,7 @@ Idea Proposal :cette application permet aux utilisateurs (parents, administratio
 
 Persona
 1) Assane est un ingenieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va regulierement a l'ecole ainsi a travers l'application il pourra surveiller les activités de son enfant.
+2)Fatou est une menagere, et elle est la grande mere de nafi qui est une eleve, comme elle ne sait ni lire ni ecrire il pourra charger a modou de suivre le controle de sa petite fille. 
 (including the testing of the idea, the persona etc.)
 
 Calendar
