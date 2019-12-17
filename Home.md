@@ -12,12 +12,20 @@ who:l'application va etre conçue pour que les parents puissent suivre les activ
 
 what:
 
-where:l'application concerne le milieu scolaire particulièrement les écoles primaire.   
+where: l'application concerne le milieu scolaire particulièrement les écoles primaire.   
 
-Persona
-1) Assane est un ingenieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va regulierement a l'ecole ainsi a travers l'application il pourra surveiller les activités de son enfant.
+# Persona
+1) Assane est un ingénieur qui est libre que durant les week-ends et il souhaite souhaite savoir si son enfant va régulièrement a l'ecole ainsi a travers l'application il pourra surveiller les activités de son enfant.
 
-2)Fatou est une menagere, et elle est la grande mere de nafi qui est une eleve, comme elle ne sait ni lire ni ecrire il pourra charger a modou de suivre le controle de sa petite fille. 
+2) Fatou est une ménagère, et elle est la grande mère de nafi qui est une élève, comme elle ne sait ni lire ni écrire il pourra charger a modou de suivre le contrôle de sa petite fille. 
+
+
+3) Les fonctionnalités de l'application sont énuméraient comme suite:
+   - Permettre aux parents de poursuivre l’assiduité de l’élève(présence,absence,retard);
+   - Disponibilité de l'emploie du temps de l’élève pour les parents;
+   - Disponibilité des bulletins d'examen de l’élève pour les parents;
+
+
 (including the testing of the idea, the persona etc.)
 
 Calendar
