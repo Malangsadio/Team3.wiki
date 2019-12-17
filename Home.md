@@ -20,7 +20,9 @@ how: -coté administration elle permet la gestion du dossier de l’élève, ges
 
 -coté enseignant elle leur permet de notifier aux parents lors de l'absence de l'élève, de saisir en ligne du cahier de texte, mise en ligne des notes des élèves avec un simple clic , la gestion automatique d'un bulletin imprimable, de Consigner des remarques concernant l'élève qui seront partagées aux parents et à l'administration.
 
- Model de Persona:  Assane est un ingénieur qui est libre que durant les week-ends et il souhaite savoir si son enfant va 
+ Model de Persona:
+ 
+    Assane est un ingénieur qui est libre que durant les week-ends et il souhaite savoir si son enfant va 
     régulièrement a l’école ainsi a travers l'application il pourra surveiller les activités de son enfant.
     Fatou est une ménagère, et elle est la grande mère de nafi qui est une élève, comme elle ne sait ni lire ni écrire il 
     pourra charger a modou de suivre le contrôle de sa petite fille. 
