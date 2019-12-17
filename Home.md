@@ -6,7 +6,7 @@ Team:  TEAM3
  App description:  Gestion School "SAYTOU NIANGOUM XALE YI"
  Idea Proposal : cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si necessaire.
 
- what: 
+ what: les problémes a résoudre c'est en permettant l'acquisition d'une application en ligne de suivie de la scolarité, en offrant des interfaces qui ne nécessitent pratiquement aucune formation, en rendant possible l'interaction avec les parents par le biais de "SAYTOU NIANGOUM XALE YI".
 
  why: c'est une application Web qui permet aux parents, enseignants et personnels administratifs d’éditer, consulter, imprimer et modifier toutes les informations d’un établissement scolaire en ligne à travers Internet.
 
