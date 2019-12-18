@@ -34,6 +34,8 @@ Assane est un ingénieur qui est libre que durant les week-ends et il souhaite s
    - Disponibilité des bulletins d'examen de l’élève pour les parents;
 
 
+API utilises: AndroidStudio, Photoshop
+
 (including the testing of the idea, the persona etc.)
 
 Calendar
