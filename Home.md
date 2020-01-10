@@ -14,11 +14,7 @@ Idea Proposal : cette application permet aux utilisateurs (parents, administrati
 
 where: l'application concerne le milieu scolaire particulièrement les écoles primaire. 
  
-how: -coté administration elle permet la gestion du dossier de l’élève, gestion des salles et des équipements, la gestion des classes, la gestion des certificats scolaire.
-
--coté parent l'application va leur permettre de consulter de l'emploi du temps, de consulter des absences (reçus aussi par e-mails dés l'absence de l'enfant), de Consulter des notes dans toutes les matières (La disponibilité des résultats le plus vite possible), Espace d'information sur l'école (tél, fax..) et sur l'enfant.
-
--coté enseignant elle leur permet de notifier aux parents lors de l'absence de l'élève, de saisir en ligne du cahier de texte, mise en ligne des notes des élèves avec un simple clic , la gestion automatique d'un bulletin imprimable, de Consigner des remarques concernant l'élève qui seront partagées aux parents et à l'administration.
+how: un message de notification sera envoyé pour permettre aux parents  de consulter l'emploi du temps, les absences (reçus aussi par e-mails dés l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax..) sera à leur disposition. 
 
  Model de Persona:
     
