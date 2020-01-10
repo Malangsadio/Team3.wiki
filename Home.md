@@ -4,17 +4,17 @@ Team: TEAM3
 
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
-Idea Proposal : cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si necessaire.
+Idea Proposal : cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si nécessaire.
 
- what: les problémes a résoudre c'est en permettant l'acquisition d'une application en ligne de suivie de la scolarité, en offrant des interfaces qui ne nécessitent pratiquement aucune formation, en rendant possible l'interaction avec les parents par le biais de "SAYTOU NIANGOUM XALE YI".
+ what: Les problèmes à résoudre c'est en permettant l'acquisition d'une application en ligne de suivie de la scolarité, en offrant des interfaces qui ne nécessitent pratiquement aucune formation, en rendant possible l'interaction avec les parents par le biais de "SAYTOU NIANGOUM XALE YI".
 
  why: c'est une application Web qui permet aux parents, enseignants et personnels administratifs d’éditer, consulter, imprimer et modifier toutes les informations d’un établissement scolaire en ligne à travers Internet.
 
  who: l'application va etre conçue pour que les parents puissent suivre les activités de leurs enfants durant l'année scolaire mais aussi va permettre aux administrations et enseignants d'informatiser certaines taches manuelles.
 
-where: l'application concerne le milieu scolaire particulièrement les écoles primaire. 
+where: L'application concerne le milieu scolaire particulièrement les écoles primaires.
  
-how: un message de notification sera envoyé pour permettre aux parents  de consulter l'emploi du temps, les absences (reçus aussi par e-mails dés l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax..) sera à leur disposition. 
+how: Un message de notification sera envoyé pour permettre aux parents de consulter l'emploi du temps, les absences (reçus aussi par e-mails dès l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax...) sera à leur disposition.
 
  Model de Persona:
     
@@ -24,13 +24,14 @@ Assane est un ingénieur qui est libre que durant les week-ends et il souhaite s
     pourra charger a modou de suivre le contrôle de sa petite fille. 
 
 
- Les fonctionnalités de l'application sont énumérées comme suite:
-   - Permettre aux parents de poursuivre l’assiduité de l’élève(présence,absence,retard);
-   - Disponibilité de l'emploie du temps de l’élève pour les parents;
-   - Disponibilité des bulletins d'examen de l’élève pour les parents;
+Les fonctionnalités de l'application sont énumérées comme suite :
+   - Permettre aux parents de poursuivre l’assiduité de l’élève (présence, absence, retard) ;
+   - Disponibilité de l'emploi du temps de l’élève pour les parents ;
+   - Disponibilité des bulletins d'examen de l’élève pour les parents ;
 
 
-3 Application similaire: ischool,
+
+3/ Application similaire: 
 
 API utilises: firebase
 
