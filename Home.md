@@ -1,7 +1,6 @@
 App name: "SAYTOU NIANGOUM XALE YI"
 
 Team: TEAM3 
-[](test3.png)
 
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
