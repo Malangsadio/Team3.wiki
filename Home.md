@@ -32,7 +32,7 @@ Les fonctionnalités de l'application sont énumérées comme suite :
 
 
 
-3/ Application similaire: 
+3/ Application similaire: ischool
 
 API utilises: firebase
 
