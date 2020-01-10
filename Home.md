@@ -36,7 +36,7 @@ Assane est un ingénieur qui est libre que durant les week-ends et il souhaite s
 
 3 Application similaire: ischool,
 
-API utilises: 
+API utilises: firebase
 
 (including the testing of the idea, the persona etc.)
 
