@@ -36,7 +36,7 @@ Assane est un ingénieur qui est libre que durant les week-ends et il souhaite s
 
 3 Application similaire: ischool,
 
-API utilises: firebase
+API utilises: 
 
 (including the testing of the idea, the persona etc.)
 
@@ -70,4 +70,4 @@ Final presentation
 
 Poster
 
-Tools : AndroidStudio, Photoshop
+Tools: AndroidStudio, Photoshop
