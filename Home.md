@@ -1,7 +1,7 @@
 App name: "SAYTOU NIANGOUM XALE YI"
 
 Team: TEAM3 
-(C:\Users\MALANG\Pictures\test3.png)
+![](test3.png)
 
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
