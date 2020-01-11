@@ -1,6 +1,7 @@
 App name: "SAYTOU NIANGOUM XALE YI"
 
 Team: TEAM3 
+Adebayo AKIOLA, Abdoulaye MBENGUE, Malang SADIO
 ![Team3](https://github.com/Malangsadio/Team3/blob/master/IMGTeam3.jpg)
 
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
