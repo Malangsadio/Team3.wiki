@@ -42,6 +42,8 @@ Calendar
 Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.google.com/spreadsheets/d/19-4gVCiz90W-Thcjz_JVykQxYASLDeufQnNLhVv9ZSU/edit#gid=8) 
 
 Architecture & Design
+Architecture(diagramme de classe et le cas d'utilisation)
+![diagrammeClasse](https://github.com/Malangsadio/Team3/blob/master/DiagClasse.jpg)
 
 Content 
 
