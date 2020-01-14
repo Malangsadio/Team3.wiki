@@ -44,7 +44,8 @@ Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.go
 Architecture & Design
 Architecture(diagramme de classe et le cas d'utilisation)
 ![diagrammeClasse](https://github.com/Malangsadio/Team3/blob/master/DiagClasse.jpg)
-![UseCase](https://github.com/Malangsadio/Team3/blob/master/useCas.jpg)
+design
+![interface](https://github.com/Malangsadio/Team3/blob/master/interface.jpg)
 
 Content 
 
