@@ -2,7 +2,7 @@ App name: "SAYTOU NIANGOUM XALE YI"
 
 Team: TEAM3 : 
 Adebayo AKIOLA, Abdoulaye MBENGUE, Malang SADIO
-![Team3](https://github.com/Malangsadio/Team3/blob/master/IMGTTeam3.jpg)
+![Team3](https://github.com/Malangsadio/Team3/blob/master/IMGTeam3.png)
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
 Idea Proposal : Cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. Nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si nécessaires.
