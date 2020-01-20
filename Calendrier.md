@@ -10,8 +10,6 @@ US2(visualisation de l'emplois temps)
 
 US9(Liste des fourniture et prix d'inscriptions)
 
-[Retrospective Sptint 1](https://github.com/Malangsadio/Team3/wiki/Sprint-1-retrospective)
- 
 Sprint 2 --- 27 Janvier au 03 Fevrier
 
 Sprint 3 --- 03 Fevrier au 10 Fevrier
