@@ -42,6 +42,7 @@ Calendar
 Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.google.com/spreadsheets/d/19-4gVCiz90W-Thcjz_JVykQxYASLDeufQnNLhVv9ZSU/edit#gid=8) 
 
 Architecture & Design
+[Architecture et design](https://github.com/Malangsadio/Team3/wiki/Architecture-et-Dising)
 Architecture(diagramme de classe et le cas d'utilisation)
 ![model](https://github.com/Malangsadio/Team3/blob/master/model.jpg)
 design
