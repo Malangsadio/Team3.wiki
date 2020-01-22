@@ -37,36 +37,14 @@ API utilises: firebase
 
 (including the testing of the idea, the persona etc.)
 
-[Calendrier](https://github.com/Malangsadio/Team3/wiki/Calendrier)
+[Calendrier Sprint](https://github.com/Malangsadio/Team3/wiki/Calendrier)
 
 Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.google.com/spreadsheets/d/19-4gVCiz90W-Thcjz_JVykQxYASLDeufQnNLhVv9ZSU/edit#gid=8) 
 
 [Architecture et design](https://github.com/Malangsadio/Team3/wiki/Architecture-et-Dising)
 
-
 Content 
 
-Sprint 1
-
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Sprint 1 retrospective
-[Retrospective Sptint 1](https://github.com/Malangsadio/Team3/wiki/Sprint-1-retrospective)
- 
-
-Sprint 2
-
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Spring retrospective
-Sprint 3
-
-Sprint planning
-Scrum
-Sprint demo - video and apk (or equivalent)
-Spring retrospective
 Final presentation
 
 Poster
