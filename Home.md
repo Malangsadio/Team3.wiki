@@ -4,6 +4,7 @@ Team: TEAM3 :
 * [Adebayo AKIOLA](https://github.com/AdebayoAkiola) 
 * [Abdoulaye MBENGUE](https://github.com/khallaz) 
 * [Malang SADIO](https://github.com/Malangsadio)
+
 ![Team3](https://github.com/Malangsadio/Team3/blob/master/IMGTeam3.png)
 App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
@@ -19,18 +20,10 @@ where: L'application concerne le milieu scolaire particulièrement les écoles p
  
 how: Un message de notification sera envoyé pour permettre aux parents de consulter l'emploi du temps, les absences (reçus aussi par e-mails dès l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax...) sera à leur disposition.
 
- Model de Persona:
-    
-Assane est un ingénieur qui est libre que durant les week-ends et il souhaite savoir si son enfant va 
-    régulièrement à l’école ainsi à travers l'application il pourra surveiller les activités de son enfant.
-    Fatou est une ménagère, et elle est la grande mère de Nafi qui est une élève, comme elle ne sait ni lire ni écrire elle pourra charger à Modou de suivre le contrôle de sa petite fille. 
+ [Model Personna](https://github.com/Malangsadio/Team3/wiki/Model-Personna) 
 
 
-Les fonctionnalités de l'application sont énumérées comme suite :
-   - Permettre aux parents de poursuivre l’assiduité de l’élève (présence, absence, retard) ;
-   - Disponibilité de l'emploi du temps de l’élève pour les parents ;
-   - Disponibilité des bulletins d'examen de l’élève pour les parents ;
-
+[Fonctionnalités](https://github.com/Malangsadio/Team3/wiki/Fonctionnalit%C3%A9s)
 
 
 3/ Application similaire: 
@@ -41,7 +34,7 @@ API utilises: firebase
 
 [Calendrier Sprint](https://github.com/Malangsadio/Team3/wiki/Calendrier)
 
-Product Backlog [Product Backlog Google Docs du Product Backlog](https://docs.google.com/spreadsheets/d/19-4gVCiz90W-Thcjz_JVykQxYASLDeufQnNLhVv9ZSU/edit#gid=8) 
+[Product Backlog Google Docs du Product Backlog](https://docs.google.com/spreadsheets/d/19-4gVCiz90W-Thcjz_JVykQxYASLDeufQnNLhVv9ZSU/edit#gid=8) 
 
 [Architecture et design](https://github.com/Malangsadio/Team3/wiki/Architecture-et-Dising)
 
