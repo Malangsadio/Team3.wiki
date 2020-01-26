@@ -1,0 +1,1 @@
+who: L'application va être conçue pour que les parents puissent suivre les activités de leurs enfants durant l'année scolaire mais aussi va permettre aux administrations et enseignants d'informatiser certaines tâches manuelles.
