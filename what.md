@@ -1,0 +1,1 @@
+what: Les problèmes à résoudre c'est en permettant l'acquisition d'une application en ligne de suivie de la scolarité, en offrant des interfaces qui ne nécessitent pratiquement aucune formation, en rendant possible l'interaction avec les parents par le biais de "SAYTOU NIANGOUM XALE YI".
