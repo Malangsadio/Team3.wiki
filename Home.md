@@ -10,15 +10,17 @@ App description :  Gestion School "SAYTOU NIANGOUM XALE YI"
  
 Idea Proposal : Cette application permet aux utilisateurs (parents, administration) de faciliter leur tâche. Nous avons deux types de personna, dans le premier type le parent qui regarde toutes les activités de ses enfants à l'école. Et le second est une ou toutes les personnes de l'administration qui connaissent déjà la situation dans l'école et à travers cela, ils pourront contacter les parents si nécessaires.
 
- what: Les problèmes à résoudre c'est en permettant l'acquisition d'une application en ligne de suivie de la scolarité, en offrant des interfaces qui ne nécessitent pratiquement aucune formation, en rendant possible l'interaction avec les parents par le biais de "SAYTOU NIANGOUM XALE YI".
+ [what](https://github.com/Malangsadio/Team3/wiki/what)
 
- why: C'est une application Web qui permet aux parents, enseignants et personnels administratifs d’éditer, consulter, imprimer et modifier toutes les informations d’un établissement scolaire en ligne à travers Internet.
+ [why](https://github.com/Malangsadio/Team3/wiki/why)
 
- who: L'application va être conçue pour que les parents puissent suivre les activités de leurs enfants durant l'année scolaire mais aussi va permettre aux administrations et enseignants d'informatiser certaines tâches manuelles.
+ [who](https://github.com/Malangsadio/Team3/wiki/who)
 
-where: L'application concerne le milieu scolaire particulièrement les écoles primaires.
+ [where](https://github.com/Malangsadio/Team3/wiki/where)
+
+ [when](https://github.com/Malangsadio/Team3/wiki/where)
  
-how: Un message de notification sera envoyé pour permettre aux parents de consulter l'emploi du temps, les absences (reçus aussi par e-mails dès l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax...) sera à leur disposition.
+[how](https://github.com/Malangsadio/Team3/wiki/how)
 
  [Model Personna](https://github.com/Malangsadio/Team3/wiki/Model-Personna) 
 
