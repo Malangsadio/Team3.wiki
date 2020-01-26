@@ -1,0 +1,1 @@
+ why: C'est une application Web qui permet aux parents, enseignants et personnels administratifs d’éditer, consulter, imprimer et modifier toutes les informations d’un établissement scolaire en ligne à travers Internet.
