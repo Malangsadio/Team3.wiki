@@ -1,0 +1,1 @@
+how: Un message de notification sera envoyé pour permettre aux parents de consulter l'emploi du temps, les absences (reçus aussi par e-mails dès l'absence de l'enfant), les notes dans toutes les matières (La disponibilité des résultats le plus vite possible) concernant leurs enfants. Mais aussi une espace d'information sur l'école (tél, fax...) sera à leur disposition.
