@@ -5,7 +5,7 @@ creation de la demo (video1)
 implémentation de la base
 
 création de l'APK
-
+https://github.com/Malangsadio/Team3/blob/master/app-debug.apk
 US2(visualisation de l'emplois temps)
 
 US9(Liste des fourniture et prix d'inscriptions)
