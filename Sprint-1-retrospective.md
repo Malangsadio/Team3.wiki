@@ -1,28 +1,30 @@
 Sprint 1 --- 20 Janvier au 27 Janvier
 
-creation de la demo (video1)
-
-implémentation de la base
+création de la demo ( video 1)
 
 création de l'APK
+
 https://github.com/Malangsadio/Team3/blob/master/app-debug.apk
+
 US2(visualisation de l'emplois temps)
 
 US9(Liste des fourniture et prix d'inscriptions)
 
 Sprint goal :
 
-US implantees :
+US implantées :US2(visualisation de l'emplois temps) & US9(Liste des fourniture et prix d'inscriptions)
 
-Nombre de US implantees versus plannifiees :
+Nombre de US implantées versus planifiées :02
 
-Quels sont les problemes rencontres par l'equipe ?
+Quels sont les problèmes rencontres par l’équipe ? 
+difficultés avec le traçage des tableau,
 
-Qu'est-ce que l'equipe fait bien ?
+Qu'est-ce que l’équipe fait bien ?
 
-Qu'est-ce que l'equipe devrait ameliorer ?
+Qu'est-ce que l’équipe devrait améliorer ?
+design et architecture
 
-Qualite et evolution du Product Backlog :
+Qualité et évolution du Product Backlog :
 
 Burndown chart :
 
