@@ -6,9 +6,9 @@ création de l'APK
 
 US1(controle d'assiduité)
 
-US5(notifier les parents)
+US5(notifier l'administration)
 
-US6(collection des données)
+US6(notifier les parents)
 
 US7(information sur les notes de devoir)
 
