@@ -29,3 +29,4 @@ Qualité et évolution du Product Backlog :
 Burndown chart :
 
 Statistics de GitHub :
+![statistic commit](https://github.com/Malangsadio/Team3/blob/master/photo.png)
