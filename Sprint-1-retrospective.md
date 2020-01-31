@@ -10,6 +10,8 @@ US2(visualisation de l'emplois temps)
 
 US9(Liste des fourniture et prix d'inscriptions)
 
+[Démo1 GestionSchool](https://youtu.be/rlPHc__rABo)
+
 Sprint goal :
 
 US implantées :US2(visualisation de l'emplois temps) & US9(Liste des fourniture et prix d'inscriptions)
