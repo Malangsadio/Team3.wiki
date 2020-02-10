@@ -1,4 +1,8 @@
 Sprint planning
 Scrum
-Sprint demo - video and apk (or equivalent)
+Sprint demo - [video demo](https://youtu.be/C43D4jDSaCU)
+
+ and apk 
+
+(or equivalent)
 Spring retrospective
