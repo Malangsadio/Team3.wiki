@@ -47,3 +47,5 @@ Final presentation
 Poster
 
 [Tools](https://github.com/Malangsadio/Team3/wiki/Tools)
+
+[présentation finale](https://docs.google.com/presentation/d/1zvzQoO0eEZV8gqXYUMKtKrUhG_B6QVHtxvDg53u39xY/edit?usp=sharing)
